@@ -29,9 +29,9 @@ You are so loved. Never forget that. 🌸`
     title: "When you need assurance",
     content: `Let me remind you of some things, because sometimes we forget:
 
-You are enough. Exactly as you are right now, in this moment.
+You are enough bebe. Even in this when you don't feel like you are. I'll make sure to make you remember that you still are po
 
-You are not too much. You are not too little. You are not a burden. You are not hard to love.
+You are not too much. You are not too little. You are not a burden and you are not hard to love po. Loving you has been like breathing to me, it has become second nature and I just want you to know that 
 
 I chose you. I keep choosing you. Not because I have to, but because you make everything a little warmer, a little brighter, a little more worth it.
 
@@ -39,27 +39,32 @@ Whatever doubts crept in today I hope this letter chases them away. You are ever
   },
   {
     title: "When I miss you",
-    content: `Missing you feels like a song stuck in my head, sweet, a little aching, impossible to ignore.
+    content: `HI BEBE THIS LETTER IS FOR WHEN I MISS YOU, which is like every other second the time passes that i dont get to be with you or do silly  
 
-I keep thinking about your laugh. The way you talk about the things you love. The way you make ordinary moments feel like something worth remembering.
+things with you, but this letter is to remind you lang po na there's not an hour in the day that I dont Think about you and wonder about how you're feeling
 
-Distance is hard. I won't pretend it isn't. But every time I miss you, it also reminds me how lucky I am to have someone worth missing this much.
-
-Can't wait for the next time I get to be with you — or even just hear your voice. Until then, this letter is a little hug from me to you.
-
+and doing. So yon I hope to spend more time with you and create more happy and sweet mamories. I miss you tons and I just wanna kiss you and baby you all the time
+hehe
+  
 I miss you so much. 🌷`
   },
   {
     title: "Open when we're together officially",
-    content: `hehe Hi bebe. 😊
+    content: `HI MY PRETTY GF 😊
 
-If you're reading this, then we made it.You;re officially my BEBE And I just want to say, I knew. I think I knew for a while that this was where we were heading, and I'm so happy I was right.
+If you're readng this now then you finally said yes to me hhihih. I just want to say that I'm very greatful po because you gave me this 
 
-You deserve to be loved loudly. To have someone who picks you every single day without question. And I want to be that person for you.
+opportunity to love you and be with you. I keep telling you that loving you is a privilege and i still stand on that po. With you life feels a lot less of just surviving
 
-I will be doing my best to show up for you in the big moments and in the quiet ones. I promise to make you feel safe, cherished, and never alone.
+it feels light, warm annd full of joy. You heal something inside me each time we spend time with each other and I really hope I do the same for you
 
-Thank you for being my person.
+Being with you just feel right and i can't imagine myself spending the rest of my life with anyone else. I'll do my best po to be here for you not just in your strongest days
+
+but also in your weakest. I also will do my best to your constant in this world full of doubts. I will always choose to love you and choose you. You are my light,
+
+My Pretty girl, My Aighttt
+
+
 
 I love you, Aight. Wholeheartedly and completely. 💕✨`
   }
