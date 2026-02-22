@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Letters for You 💌</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Lato:wght@300;400&family=Caveat:wght@400;600&display=swap" rel="stylesheet"/>
+</head>
+<body class="letters-body">
+
+  <div class="petals-container" id="petals"></div>
+
+  <header class="letters-header">
+    <h1>Welcome to our little website, Pretty girl! 💕</h1>
+  </header>
+
+  <main class="letters-main">
+    <p class="letters-intro">Click an envelope to open your letter 🌸</p>
+
+    <div class="envelopes-grid">
+
+      <!-- Envelope 1 -->
+      <div class="envelope-card" onclick="openLetter(0)">
+        <div class="envelope-icon">💌</div>
+        <div class="envelope-label">When you feel overwhelmed</div>
+      </div>
+
+      <!-- Envelope 2 -->
+      <div class="envelope-card" onclick="openLetter(1)">
+        <div class="envelope-icon">💌</div>
+        <div class="envelope-label">When you feel sad</div>
+      </div>
+
+      <!-- Envelope 3 -->
+      <div class="envelope-card" onclick="openLetter(2)">
+        <div class="envelope-icon">💌</div>
+        <div class="envelope-label">When you need assurance</div>
+      </div>
+
+      <!-- Envelope 4 -->
+      <div class="envelope-card" onclick="openLetter(3)">
+        <div class="envelope-icon">💌</div>
+        <div class="envelope-label">When I miss you</div>
+      </div>
+
+      <!-- Envelope 5 -->
+      <div class="envelope-card" onclick="openLetter(4)">
+        <div class="envelope-icon">💌</div>
+        <div class="envelope-label">Open when we're together officially</div>
+      </div>
+
+    </div>
+  </main>
+
+  <!-- Modal Overlay -->
+  <div class="modal-overlay" id="modalOverlay" onclick="closeLetter()">
+    <div class="letter-modal" onclick="event.stopPropagation()">
+      <button class="close-btn" onclick="closeLetter()">✕</button>
+      <div class="letter-wax-seal">💕</div>
+      <h2 class="letter-title" id="letterTitle"></h2>
+      <div class="letter-body" id="letterBody"></div>
+      <div class="letter-signature">With all my love, Khole 💗</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // Floating petals
+    const container = document.getElementById('petals');
+    const emojis = ['🌸','🌷','💕','✨','🌼','💗'];
+    for (let i = 0; i < 18; i++) {
+      const p = document.createElement('div');
+      p.classList.add('petal');
+      p.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+      p.style.left = Math.random() * 100 + 'vw';
+      p.style.animationDuration = (6 + Math.random() * 8) + 's';
+      p.style.animationDelay = (Math.random() * 8) + 's';
+      p.style.fontSize = (14 + Math.random() * 18) + 'px';
+      container.appendChild(p);
+    }
+  </script>
+</body>
+</html>
